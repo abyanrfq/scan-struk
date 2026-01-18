@@ -128,31 +128,6 @@ npm start -- --tunnel
 - Pastikan koneksi internet stabil
 - Photo harus jelas dan readable
 
-## 📖 Dokumentasi Lebih Lanjut
 
-- [Expo Documentation](https://docs.expo.dev/)
-- [React Native Documentation](https://reactnative.dev/)
-- [Firebase Documentation](https://firebase.google.com/docs)
 
-## 👨‍💻 Kontribusi
 
-Kami welcome contributions! Silakan:
-
-1. Fork repository
-2. Buat branch fitur (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push ke branch (`git push origin feature/AmazingFeature`)
-5. Open Pull Request
-
-## 📄 Lisensi
-
-Project ini open source dan tersedia di bawah MIT License.
-
-## 📞 Kontak
-
-- GitHub: [abyanrfq](https://github.com/abyanrfq)
-- Repository: [scan-struk](https://github.com/abyanrfq/scan-struk)
-
----
-
-**Happy Coding! 🎉**
