@@ -1,50 +1,158 @@
-# Welcome to your Expo app 👋
+# 📱 SmartMoney - Aplikasi Pencatat Struk Belanja
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikasi mobile untuk memindai dan mencatat struk belanja secara otomatis menggunakan OCR (Optical Character Recognition).
 
-## Get started
+## ✨ Fitur Utama
 
-1. Install dependencies
+- 📸 **Pemindaian Struk** - Ambil foto struk belanja dan ekstrak informasi secara otomatis
+- 🔍 **OCR Cerdas** - Pengenalan teks otomatis dari gambar struk
+- 💰 **Tracking Pengeluaran** - Catat dan pantau semua pengeluaran Anda
+- 📊 **Analitik** - Visualisasi data pengeluaran dengan chart dan statistik
+- 🏪 **Kategori** - Organisir pengeluaran berdasarkan kategori
+- 🔐 **Autentikasi** - Login aman dengan Firebase
+
+## 🚀 Memulai
+
+### Prasyarat
+
+- Node.js (v16 atau lebih baru)
+- npm atau yarn
+- Expo Go (untuk testing di mobile)
+
+### Instalasi
+
+1. Clone repository
+
+   ```bash
+   git clone https://github.com/abyanrfq/scan-struk.git
+   cd scan-struk
+   ```
+
+2. Install dependencies
 
    ```bash
    npm install
    ```
 
-2. Start the app
+3. Jalankan aplikasi
 
    ```bash
-   npx expo start
+   npx expo start --tunnel
    ```
 
-In the output, you'll find options to open the app in a
+4. Buka di Expo Go
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   - **Android**: Scan QR code dengan Expo Go
+   - **iOS**: Buka dengan Camera app, scan QR code
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 📁 Struktur Project
 
-## Get a fresh project
+```
+smartmoney/
+├── app/                    # Pages dan routing
+│   ├── (auth)/            # Authentication screens
+│   ├── (tabs)/            # Tab navigation
+│   └── index.tsx          # Home screen
+├── components/            # Reusable components
+├── lib/                   # Business logic
+│   ├── auth.ts           # Firebase authentication
+│   ├── database.ts       # Firestore operations
+│   ├── ocr.ts            # OCR processing
+│   └── firebase.ts       # Firebase configuration
+├── hooks/                 # Custom React hooks
+├── constants/             # App constants
+└── utils/                 # Utility functions
+```
 
-When you're ready, run:
+## 🛠️ Tech Stack
+
+- **Framework**: React Native + Expo
+- **Language**: TypeScript
+- **Backend**: Firebase (Auth + Firestore)
+- **OCR**: OCR.space API + Vision Camera
+- **UI**: React Native Paper + Expo Components
+
+## 📋 Perintah Penting
 
 ```bash
+# Jalankan dengan tunnel mode
+npm start -- --tunnel
+
+# Jalankan di Android emulator
+npm run android
+
+# Jalankan di iOS simulator
+npm run ios
+
+# Jalankan di web
+npm run web
+
+# Lint kode
+npm run lint
+
+# Reset project
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🔧 Konfigurasi
 
-## Learn more
+### Firebase Setup
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Buat project di [Firebase Console](https://console.firebase.google.com)
+2. Copy credentials ke file `.env.local` atau update `lib/firebase.ts`
+3. Enable Firestore Database
+4. Enable Authentication (Email/Password)
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### OCR Configuration
 
-## Join the community
+App menggunakan OCR.space API (free tier). Untuk unlimited usage, dapatkan API key di [OCR.space](https://ocr.space/ocrapi).
 
-Join our community of developers creating universal apps.
+## 🐛 Troubleshooting
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Aplikasi tidak terbuka di Expo Go
+
+```bash
+# Clear cache dan restart
+rm -r node_modules
+npm install
+npm start -- --tunnel
+```
+
+### Error Firebase
+
+- Pastikan Firestore Rules sudah dikonfigurasi
+- Check Firebase Console untuk error logs
+
+### Issue OCR
+
+- Pastikan koneksi internet stabil
+- Photo harus jelas dan readable
+
+## 📖 Dokumentasi Lebih Lanjut
+
+- [Expo Documentation](https://docs.expo.dev/)
+- [React Native Documentation](https://reactnative.dev/)
+- [Firebase Documentation](https://firebase.google.com/docs)
+
+## 👨‍💻 Kontribusi
+
+Kami welcome contributions! Silakan:
+
+1. Fork repository
+2. Buat branch fitur (`git checkout -b feature/AmazingFeature`)
+3. Commit changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push ke branch (`git push origin feature/AmazingFeature`)
+5. Open Pull Request
+
+## 📄 Lisensi
+
+Project ini open source dan tersedia di bawah MIT License.
+
+## 📞 Kontak
+
+- GitHub: [abyanrfq](https://github.com/abyanrfq)
+- Repository: [scan-struk](https://github.com/abyanrfq/scan-struk)
+
+---
+
+**Happy Coding! 🎉**
